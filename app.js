@@ -81,7 +81,8 @@ function render(d) {
   }
   need.append(el('p', 'fine',
     'This is the average score you need across your remaining finals work (final lecture exam, remaining ' +
-'CodeChum lab, and the final lab exam if it is not recorded yet). Finals seatwork and attendance are counted at your midterm level until they are recorded.'));
+'CodeChum lab, and the final lab exam if it is not recorded yet). Finals seatwork and attendance are counted at your midterm level until they are recorded.'));    
+  card.append(need);
   const topics = d.removal_topics;
   if (Array.isArray(topics) && topics.length && Number(d.need_removal_pct) <= HIGH_REMOVAL && Number(d.need_pass_pct) > 0) {
     const rem = el('div', 'removal');
