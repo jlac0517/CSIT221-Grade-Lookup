@@ -9,7 +9,7 @@ const REMOVAL_RULES = [
 ];
 const PASS_LINE = '58.5% (grade 3.0)';
 const REMOVAL_LINE = '43.5% (grade 2.5)';
-const HIGH_REMOVAL = 70;
+const HIGH_REMOVAL = 75;
 
 const db = createClient(SUPABASE_URL, SUPABASE_KEY, {
   auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
