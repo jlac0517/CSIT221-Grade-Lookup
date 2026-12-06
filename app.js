@@ -80,8 +80,7 @@ function render(d) {
     need.append(needRow('To qualify for the removal exam', REMOVAL_LINE, d.need_removal_pct, d.max_final_pct));
   }
   need.append(el('p', 'fine',
-        'This is the average score you need across the final lecture exam and the remaining CodeChum labs. ' +
-    'Finals seatwork and attendance are counted at your midterm level until they are recorded.'));    
+            'This is the score you need on the final lecture exam. '));
   card.append(need);
   const topics = d.removal_topics;
   if (Array.isArray(topics) && topics.length && Number(d.need_removal_pct) <= HIGH_REMOVAL && Number(d.need_pass_pct) > 0) {
